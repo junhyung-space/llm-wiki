@@ -41,6 +41,10 @@
 2. 프로젝트의 `raw sources`와 기존 `derived wiki` 문서를 함께 넣는다.
 3. 새 위키를 만들지, 기존 위키를 갱신할지 요청한다.
 
+저장소 URL을 함께 전달해야 할 때는 아래 주소를 기준으로 참고하라고 말하면 된다.
+
+- 저장소 URL: [https://github.com/junhyung-space/llm-wiki](https://github.com/junhyung-space/llm-wiki)
+
 ### 가장 짧은 요청
 
 ```text
@@ -51,6 +55,14 @@ compiled-reference와 core-v1를 기준으로 이 프로젝트용 위키를 만�
 
 ```text
 compiled-reference와 core-v1를 기준으로 이 프로젝트에 맞는 LLM Wiki를 만들어줘.
+raw sources와 derived wiki를 구분하고, 기존 문서와 새 자료를 크로스 체크해서 필요한 문서 구조와 갱신안을 제안해줘.
+```
+
+### 저장소 URL과 함께 요청
+
+```text
+https://github.com/junhyung-space/llm-wiki 저장소를 참고해줘.
+특히 prompts/compiled-reference.md와 prompts/core-v1.md를 기준으로 이 프로젝트에 맞는 LLM Wiki를 만들어줘.
 raw sources와 derived wiki를 구분하고, 기존 문서와 새 자료를 크로스 체크해서 필요한 문서 구조와 갱신안을 제안해줘.
 ```
 
